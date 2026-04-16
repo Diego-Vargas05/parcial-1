@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Sistema Contable</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+   
+    <div class="header-azul">
+        <strong>GRUPOS CONTABLES</strong>
+        <p>UNIDAD: 0252 - Nivel Central</p>
+    </div>
+
+    <h3 class="subtitulo">GRUPO CONTABLE</h3>
+
+   
+    <div class="formulario">
+
+        <div class="fila">
+            <label>Grupo:</label>
+            <input type="text" value="2" class="input-pequeno">
+
+            <label>Nombre:</label>
+            <select>
+                <option>MUEBLES Y ENSERES DE OFICINA</option>
+            </select>
+        </div>
+
+        <div class="fila">
+            <label>Vida Útil:</label>
+            <input type="text" value="10" class="input-pequeno">
+
+            <label>Observaciones:</label>
+            <textarea rows="2"></textarea>
+        </div>
+
+        <div class="fila">
+            <label>
+                <input type="checkbox" checked> Deprecia
+            </label>
+        </div>
+
+    </div>
+
+    
+    <div class="tabla-scroll">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>CÓDIGO</th>
+                    <th>NOMBRE AUXILIAR</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>ACONDICIONADOR DE AIRE</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>ALACENA</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>ALFOMBRA O TAPIZ</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>AMPLIADORA DE FOTOGRAFIA</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>ARMARIO</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+  
+    <div class="footer-botones">
+
+        <button>Nuevo</button>
+        <button>Modificar</button>
+        <button disabled>Guardar</button>
+        <button>Eliminar</button>
+        <button>Salir</button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
